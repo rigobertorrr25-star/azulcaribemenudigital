@@ -471,7 +471,7 @@ function attachCardEvents() {
 // mientras se baja. Según cuánto se haya bajado se dibuja un cuadro del video
 // (images/recorrido/f001.jpg … fNNN.jpg). Para cambiar el video: reemplaza esos
 // cuadros y pon aquí cuántos son.
-const JOURNEY_FRAMES = 140;
+const JOURNEY_FRAMES = 133;
 function initJourney() {
   const section = document.getElementById("lounge");
   const canvas = document.getElementById("journey-canvas");
@@ -564,7 +564,7 @@ function initJourney() {
     if (target !== current || currentShown !== target) draw(target);
     if (bar) bar.style.transform = `scaleX(${p})`;
     section.classList.toggle("journey-started", p > 0.02);
-    section.classList.toggle("journey-intro", p < 0.08);
+    section.classList.toggle("journey-intro", p < 0.05);
     steps.forEach(s => {
       const on = p >= parseFloat(s.dataset.from) && p < parseFloat(s.dataset.to);
       s.classList.toggle("on", on);
