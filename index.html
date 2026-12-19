@@ -18,6 +18,13 @@
 <link rel="stylesheet" href="styles.css?v=20261130b">
 </head>
 <body>
+<!-- ===== AVISO "ERROR AL CARGAR" (pedido de Rigoberto, 19 dic 2026) =====
+     Tapa toda la página con una pantalla negra. Para quitarlo y que la página
+     vuelva a verse normal, borra este bloque completo (hasta FIN DEL AVISO). -->
+<style>html,body{overflow:hidden!important;height:100%;}
+#aviso-error{position:fixed;inset:0;z-index:2147483647;background:#000;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;font-family:Arial,Helvetica,sans-serif;font-size:clamp(28px,6vw,56px);font-weight:700;letter-spacing:.04em;}</style>
+<div id="aviso-error" role="alert">ERROR AL CARGAR</div>
+<!-- ===== FIN DEL AVISO ===== -->
 
 <!-- ===== BARRA SUPERIOR: logo dorado, secciones, idioma y reserva ===== -->
 <header class="topbar" id="topbar">
